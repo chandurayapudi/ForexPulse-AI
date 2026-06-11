@@ -1,0 +1,46 @@
+# Virtual Environment
+
+venv/
+.venv/
+
+# Python Cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# Streamlit Cache
+
+.streamlit/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Environment Variables
+
+.env
+
+# Build Files
+
+build/
+dist/
+
+# Temporary Files
+
+*.tmp
+*.bak
